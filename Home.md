@@ -19,7 +19,7 @@ import * as Infill from 'https://cdn.jsdelivr.net/npm/infill@latest/dist/esm/mai
 
 ### HTML script tag
 ```html
-<link rel="https://cdn.jsdelivr.net/npm/infill@latest/dist/script/main.global.js"></link>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/infill@latest/dist/script/main.global.js"></link>
 ```
 
 > [!TIP]
@@ -183,11 +183,11 @@ Set the markdown contents of the editor
 To change the default theme of YAMP you can import one of the following CSS files.
 
 ```html
-<style src="https://cdn.jsdelivr.net/npm/infill@latest/dist/css/themes/light.css"></style>
-<style src="https://cdn.jsdelivr.net/npm/infill@latest/dist/css/themes/pastel_sand.css"></style>
-<style src="https://cdn.jsdelivr.net/npm/infill@latest/dist/css/themes/pastel_earth.css"></style>
-<style src="https://cdn.jsdelivr.net/npm/infill@latest/dist/css/themes/oled.css"></style>
-<style src="https://cdn.jsdelivr.net/npm/infill@latest/dist/css/themes/ultra_marine_blue.css"></style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/infill@latest/dist/css/themes/light.css"></link>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/infill@latest/dist/css/themes/pastel_sand.css"></link>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/infill@latest/dist/css/themes/pastel_earth.css"></link>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/infill@latest/dist/css/themes/oled.css"></link>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/infill@latest/dist/css/themes/ultra_marine_blue.css"></link>
 ```
 
 # 🎨 Custom themes
