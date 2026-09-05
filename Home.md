@@ -19,7 +19,7 @@ import * as Infill from 'https://cdn.jsdelivr.net/npm/infill@latest/dist/esm/mai
 
 ### HTML script tag
 ```html
-<link src="https://cdn.jsdelivr.net/npm/infill@latest/dist/script/main.global.js"></link>
+<link rel="https://cdn.jsdelivr.net/npm/infill@latest/dist/script/main.global.js"></link>
 ```
 
 > [!TIP]
