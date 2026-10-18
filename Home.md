@@ -27,7 +27,7 @@ import * as Infill from 'https://cdn.jsdelivr.net/npm/infill@latest/dist/esm/mai
 
 ## CSS
 ```html
-<style src="https://cdn.jsdelivr.net/npm/infill@latest/dist/css/main.css"></style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/infill@latest/dist/css/main.css"></link>
 ```
 
 # ⚡Getting started
