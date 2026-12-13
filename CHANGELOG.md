@@ -1,11 +1,14 @@
 # Infill v0.2.5 (13/12/2026)
 ### Bugs fixed
--  Line breaks weren't handeled propperly causing some weird behaviour
+- Line breaks weren't handeled propperly causing some weird behaviour
+
 <br><br>
 
 # Infill v0.2.4 (12/12/2026)
 ### Bugs fixed
 - The editor fully captured CTRL Z, Y shortcuts even when not focussed
+
+<br><br>
 
 # Infill v0.2.3 (11/12/2026)
 ### Bugs fixed
